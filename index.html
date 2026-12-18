@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Учебный проект Growing Landing — портфолио веб-разработчика">
     <title>Growing Landing — портфолио</title>
-    <link rel="stylesheet" href="css/st.css">
-    <script src="js/js.js" defer></script>
+    <link rel="stylesheet" href="css/styless.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
 <header class="header" id="top">
@@ -91,20 +91,19 @@
             <div class="section-heading">
                 <div><p class="section-label">02 / Чем занимаюсь</p>
                     <h2>Что я могу <em>создать.</em></h2></div>
-                <p class="section-intro">Пока карточки статические. Позже будем управлять содержимым с помощью
-                    JavaScript.</p></div>
+                <p class="section-intro">Нажмите «Заказать» — нужная услуга сразу выберется в форме обратной связи.</p></div>
             <div class="cards" id="services-list">
                 <article class="service-card"><span class="service-icon">◈</span><span class="card-number">01</span>
                     <h3>Лендинги</h3>
-                    <p>Современные одностраничные сайты с понятной структурой.</p><span class="card-arrow">↗</span>
+                    <p>Современные одностраничные сайты с понятной структурой.</p><button type="button" class="service-order" data-service="landing">Заказать</button><span class="card-arrow">↗</span>
                 </article>
                 <article class="service-card"><span class="service-icon">▦</span><span class="card-number">02</span>
                     <h3>Адаптивная вёрстка</h3>
-                    <p>Аккуратные интерфейсы для телефона, планшета и компьютера.</p><span class="card-arrow">↗</span>
+                    <p>Аккуратные интерфейсы для телефона, планшета и компьютера.</p><button type="button" class="service-order" data-service="responsive">Заказать</button><span class="card-arrow">↗</span>
                 </article>
                 <article class="service-card"><span class="service-icon">⌘</span><span class="card-number">03</span>
                     <h3>Интерактивность</h3>
-                    <p>Кнопки, формы и динамические элементы — скоро на JavaScript.</p><span class="card-arrow">↗</span>
+                    <p>Кнопки, формы и динамические элементы — скоро на JavaScript.</p><button type="button" class="service-order" data-service="interactive">Заказать</button><span class="card-arrow">↗</span>
                 </article>
             </div>
         </div>
@@ -114,8 +113,16 @@
         <div class="section-heading">
             <div><p class="section-label">03 / Портфолио</p>
                 <h2>Избранные <em>проекты.</em></h2></div>
-            <p class="section-intro">Выбирайте категорию и технологию, сортируйте проекты и нажимайте «Показать ещё».</p></div>
+            <p class="section-intro">Ищите проекты по тексту, выбирайте категорию и технологию, сортируйте и нажимайте «Показать ещё».</p></div>
         <div class="portfolio-controls">
+            <div class="search-field portfolio-search">
+                <label for="project-search">Поиск проектов</label>
+                <div class="search-row">
+                    <input type="search" id="project-search" name="search"
+                           placeholder="Название, описание или технология" autocomplete="off">
+                    <button type="button" class="filter-button" id="search-clear">Очистить</button>
+                </div>
+            </div>
             <div class="portfolio-filters" id="project-filters">
                 <button type="button" class="filter-button category active" data-category="all">Все</button>
                 <button type="button" class="filter-button category" data-category="landing">Лендинги</button>
@@ -148,7 +155,7 @@
         <div class="projects-grid" id="projects-list"></div>
         <div class="empty-state hidden" id="empty-state">
             <h3>Ничего не найдено</h3>
-            <p>Для выбранных категории и технологии проектов нет. Попробуйте изменить фильтры.</p>
+            <p>По вашему запросу и выбранным фильтрам проектов нет. Измените запрос или фильтры.</p>
         </div>
         <div class="projects-footer">
             <p class="projects-count" id="count" aria-live="polite"></p>
@@ -243,31 +250,46 @@
         <div class="container contact-grid">
             <div><p class="section-label">08 / Контакты</p>
                 <h2>Есть идея?<br><em>Давайте обсудим.</em></h2>
-                <p>Контактная форма пока демонстрационная. На лекции №10 добавим проверку имени, email, телефона и
-                    сообщения, в том числе через RegExp.</p><a href="mailto:hello@example.com" class="contact-email">hello@example.com
+                <p>Заполните форму: данные проверяются прямо в браузере (RegExp), телефон форматируется маской. Отправка имитируется без сервера.</p><a href="mailto:hello@example.com" class="contact-email">hello@example.com
                     ↗</a></div>
-            <form class="contact-form" id="contact-form"><label for="contact-name">Ваше имя</label><input
-                    id="contact-name" name="name" type="text" placeholder="Как вас зовут?"><small class="field-error"
-                                                                                                  id="name-error"
-                                                                                                  aria-live="polite"></small><label
-                    for="contact-email">Email</label><input id="contact-email" name="email" type="email"
-                                                            placeholder="example@mail.com"><small class="field-error"
-                                                                                                  id="email-error"
-                                                                                                  aria-live="polite"></small><label
-                    for="contact-phone">Телефон (+996)</label><input id="contact-phone" name="phone" type="tel"
-                                                                     placeholder="+996700123456"
-                                                                     autocomplete="tel"><small class="field-error"
-                                                                                               id="phone-error"
-                                                                                               aria-live="polite"></small><label
-                    for="contact-message">Сообщение</label><textarea id="contact-message" name="message" rows="4"
-                                                                     placeholder="Расскажите о проекте"></textarea><small
-                    class="field-error" id="message-error" aria-live="polite"></small>
-                <button class="button button-primary" type="submit" disabled title="Активируем на лекции №10">Отправить
-                    сообщение ↗
-                </button>
-                <p class="form-note">Пока кнопка отключена. Проверку и обработчик submit студенты добавят на лекции
-                    №10.</p>
-                <p id="form-feedback" aria-live="polite"></p></form>
+            <form class="contact-form" id="contact-form" novalidate>
+                <label for="contact-name">Ваше имя</label>
+                <input id="contact-name" name="name" type="text" placeholder="Как вас зовут?" autocomplete="name" required>
+                <small class="field-error" id="name-error" aria-live="polite"></small>
+
+                <label for="contact-email">Email</label>
+                <input id="contact-email" name="email" type="email" placeholder="example@mail.com" autocomplete="email" required>
+                <small class="field-error" id="email-error" aria-live="polite"></small>
+
+                <label for="contact-phone">Телефон (+996)</label>
+                <input id="contact-phone" name="phone" type="tel" placeholder="+996 (700) 123-456" autocomplete="tel" required>
+                <small class="field-error" id="phone-error" aria-live="polite"></small>
+
+                <label for="contact-service">Услуга</label>
+                <select id="contact-service" name="service" required>
+                    <option value="">Выберите услугу</option>
+                    <option value="landing">Лендинги</option>
+                    <option value="responsive">Адаптивная вёрстка</option>
+                    <option value="interactive">Интерактивность</option>
+                </select>
+                <small class="field-error" id="service-error" aria-live="polite"></small>
+
+                <label for="contact-message">Сообщение</label>
+                <textarea id="contact-message" name="message" rows="4" maxlength="500" placeholder="Расскажите о проекте" required></textarea>
+                <div class="message-meta">
+                    <small class="field-error" id="message-error" aria-live="polite"></small>
+                    <small class="char-counter" id="message-counter">0 / 500</small>
+                </div>
+
+                <div class="checkbox-row">
+                    <input id="contact-agreement" name="agreement" type="checkbox" required>
+                    <label for="contact-agreement">Согласен на обработку данных (учебный проект, данные никуда не отправляются)</label>
+                </div>
+                <small class="field-error" id="agreement-error" aria-live="polite"></small>
+
+                <button class="button button-primary" type="submit">Отправить сообщение ↗</button>
+                <p id="form-feedback" aria-live="polite"></p>
+            </form>
         </div>
     </section>
 </main>
