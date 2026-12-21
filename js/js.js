@@ -713,7 +713,7 @@ const slider = document.querySelector('.reviews-slider');
 let intervalId = null;
 function startSlider() {
     if (intervalId !== null) return;
-    intervalId = setInterval(nextSlide, 5000);
+    intervalId = setInterval(nextSlide, 1000);
 }
 function stopSlider() {
     clearInterval(intervalId);
