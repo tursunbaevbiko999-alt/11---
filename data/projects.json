@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "title": "Creative Studio",
+    "description": "Лендинг креативной студии с крупным заголовком и портфолио.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 3,
+    "year": 2024,
+    "image": "img/landing-1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Coffee Point",
+    "description": "Одностраничный сайт кофейни с меню и формой заказа.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 4,
+    "year": 2023,
+    "image": "img/landing-2.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Travel Kyrgyzstan",
+    "description": "Лендинг о путешествиях по Кыргызстану с галереей мест.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 3,
+    "year": 2025,
+    "image": "img/landing-3.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Fitness Club",
+    "description": "Адаптивный лендинг фитнес-клуба с тарифами и расписанием.",
+    "category": "landing",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 4,
+    "year": 2026,
+    "image": "img/landing-4.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Sneaker Store",
+    "description": "Интернет-магазин кроссовок с каталогом и корзиной.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React"
+    ],
+    "rating": 5,
+    "year": 2025,
+    "image": "img/shop-1.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Book Market",
+    "description": "Магазин книг с карточками товаров и рейтингом.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 3,
+    "year": 2024,
+    "image": "img/shop-2.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Tech Gadgets",
+    "description": "Магазин гаджетов с фильтрами по цене и бренду.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "React"
+    ],
+    "rating": 4,
+    "year": 2026,
+    "image": "img/shop-3.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Flower Shop",
+    "description": "Небольшой магазин цветов с доставкой по городу.",
+    "category": "shop",
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "rating": 2,
+    "year": 2023,
+    "image": "img/shop-4.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Task Manager",
+    "description": "Приложение для списка задач с отметкой выполнения.",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React"
+    ],
+    "rating": 5,
+    "year": 2026,
+    "image": "img/app-1.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Weather Now",
+    "description": "Приложение с прогнозом погоды для выбранного города.",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 4,
+    "year": 2025,
+    "image": "img/app-2.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Budget Tracker",
+    "description": "Учёт доходов и расходов с итоговой статистикой.",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React"
+    ],
+    "rating": 4,
+    "year": 2024,
+    "image": "img/app-3.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Quiz Master",
+    "description": "Приложение-викторина с вопросами и подсчётом баллов.",
+    "category": "app",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "rating": 3,
+    "year": 2023,
+    "image": "img/app-4.jpg"
+  }
+]

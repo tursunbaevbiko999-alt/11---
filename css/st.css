@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
-
 :root {
     --ink: #202235;
     --muted: #737588;
@@ -11,40 +10,32 @@
     --white: #fff;
     --radius: 1.25rem
 }
-
 * {
     box-sizing: border-box
 }
-
 html {
     scroll-behavior: smooth
 }
-
 body {
     margin: 0;
     color: var(--ink);
     font-family: 'DM Sans', Arial, sans-serif;
     background: #fff
 }
-
 a {
     color: inherit;
     text-decoration: none
 }
-
 button, input, textarea {
     font: inherit
 }
-
 button {
     cursor: pointer
 }
-
 .container {
     width: min(100% - 3rem, 72rem);
     margin-inline: auto
 }
-
 .header {
     background: #fff;
     border-bottom: 1px solid var(--border);
@@ -52,14 +43,12 @@ button {
     top: 0;
     z-index: 10
 }
-
 .header-inner {
     min-height: 5.4rem;
     display: flex;
     align-items: center;
     gap: 2.5rem
 }
-
 .brand {
     display: inline-flex;
     align-items: center;
@@ -70,7 +59,6 @@ button {
     white-space: nowrap;
     letter-spacing: -.06em
 }
-
 .brand-mark {
     display: grid;
     place-items: center;
@@ -82,27 +70,22 @@ button {
     color: white;
     font-size: 1.2rem
 }
-
 .brand-dot {
     color: var(--accent)
 }
-
 .nav {
     display: flex;
     gap: 2rem;
     margin-left: auto
 }
-
 .nav a {
     font-size: .89rem;
     font-weight: 700;
     color: #5c5e70
 }
-
 .nav a:hover {
     color: var(--accent)
 }
-
 .header-cta {
     font-size: .88rem;
     font-weight: 800;
@@ -112,22 +95,18 @@ button {
     border-radius: .65rem;
     white-space: nowrap
 }
-
 .header-cta span {
     margin-left: .5rem
 }
-
 .nav-toggle {
     position: absolute;
     opacity: 0;
     width: 0;
     height: 0
 }
-
 .burger {
     display: none
 }
-
 .hero {
     display: grid;
     grid-template-columns:1.1fr .9fr;
@@ -136,7 +115,6 @@ button {
     padding-block: 5rem 5.5rem;
     gap: 3rem
 }
-
 .eyebrow {
     display: inline-flex;
     align-items: center;
@@ -149,35 +127,29 @@ button {
     font-size: .76rem;
     font-weight: 700
 }
-
 .online-dot {
     width: .5rem;
     height: .5rem;
     border-radius: 50%;
     background: #51cba2
 }
-
 .hero-kicker {
     font-size: 1rem;
     font-weight: 700;
     margin: 1.65rem 0 1rem
 }
-
 .hero h1, .section h2, .contact-section h2 {
     font-family: Manrope, sans-serif;
     letter-spacing: -.065em;
     line-height: 1.12
 }
-
 .hero h1 {
     font-size: clamp(2.9rem, 5.2vw, 4.65rem);
     margin: 0
 }
-
 .accent {
     color: var(--accent)
 }
-
 .hero-description {
     font-size: 1.04rem;
     line-height: 1.85;
@@ -185,13 +157,11 @@ button {
     max-width: 32rem;
     margin: 1.45rem 0 1.8rem
 }
-
 .hero-actions {
     display: flex;
     flex-wrap: wrap;
     gap: .8rem
 }
-
 .button {
     display: inline-flex;
     align-items: center;
@@ -203,26 +173,21 @@ button {
     font-size: .9rem;
     border: 1px solid transparent
 }
-
 .button-primary {
     background: var(--accent);
     color: white
 }
-
 .button-primary:hover {
     background: var(--accent-dark)
 }
-
 .button-outline {
     background: white;
     border-color: #dedce8
 }
-
 .button:disabled {
     opacity: .48;
     cursor: not-allowed
 }
-
 .hero-footnote {
     display: flex;
     align-items: center;
@@ -231,12 +196,10 @@ button {
     color: var(--muted);
     font-size: .8rem
 }
-
 .avatar-stack {
     display: flex;
     padding-left: .4rem
 }
-
 .avatar-stack b {
     display: grid;
     place-items: center;
@@ -249,15 +212,12 @@ button {
     color: #6553ae;
     font-size: .65rem
 }
-
 .avatar-stack b:nth-child(2) {
     background: #d4f5e9
 }
-
 .avatar-stack b:nth-child(3) {
     background: #ffebcf
 }
-
 .hero-visual {
     position: relative;
     min-height: 26rem;
@@ -265,23 +225,19 @@ button {
     place-items: center;
     background: radial-gradient(circle at 50% 50%, #ede7ff 0%, #f9f7ff 57%, transparent 73%)
 }
-
 .visual-orbit {
     position: absolute;
     border: 1px solid #dcd4fb;
     border-radius: 50%
 }
-
 .orbit-one {
     width: 21rem;
     height: 21rem
 }
-
 .orbit-two {
     width: 28rem;
     height: 28rem
 }
-
 .code-card {
     position: relative;
     z-index: 1;
@@ -293,7 +249,6 @@ button {
     transform: rotate(-3deg);
     overflow: hidden
 }
-
 .code-header {
     display: flex;
     justify-content: space-between;
@@ -303,12 +258,10 @@ button {
     color: #b7b4d2;
     font-size: .7rem
 }
-
 .traffic {
     display: flex;
     gap: .35rem
 }
-
 .traffic i {
     display: block;
     width: .48rem;
@@ -316,42 +269,33 @@ button {
     background: #ff7e7e;
     border-radius: 50%
 }
-
 .traffic i:nth-child(2) {
     background: #ffd479
 }
-
 .traffic i:nth-child(3) {
     background: #75d9b5
 }
-
 .code-lines {
     padding: 1.35rem 1.5rem;
     font-family: Consolas, monospace;
     font-size: .78rem;
     line-height: 1.75
 }
-
 .code-lines p {
     margin: .25rem 0
 }
-
 .violet {
     color: #bc9aff
 }
-
 .green {
     color: #a1e9c7
 }
-
 .orange {
     color: #ffcf9a
 }
-
 .code-comment {
     color: #8885ad
 }
-
 .floating-chip {
     position: absolute;
     z-index: 2;
@@ -365,22 +309,18 @@ button {
     font-size: .75rem;
     font-weight: 800
 }
-
 .chip-top {
     top: 3rem;
     right: 0
 }
-
 .chip-bottom {
     bottom: 3rem;
     left: 0
 }
-
 .ticker {
     border-block: 1px solid var(--border);
     background: #fafaff
 }
-
 .ticker-inner {
     display: flex;
     justify-content: space-between;
@@ -393,20 +333,16 @@ button {
     font-size: .78rem;
     letter-spacing: .13em
 }
-
 .ticker-star {
     color: #b7a8ee;
     font-size: 1.4rem
 }
-
 .section {
     padding-block: 6.5rem
 }
-
 .section-soft {
     background: var(--soft)
 }
-
 .section-label {
     color: var(--accent);
     font-size: .77rem;
@@ -415,7 +351,6 @@ button {
     letter-spacing: .12em;
     margin: 0 0 1rem
 }
-
 .section-heading {
     display: flex;
     justify-content: space-between;
@@ -423,17 +358,14 @@ button {
     gap: 2rem;
     margin-bottom: 2.5rem
 }
-
 .section h2, .contact-section h2 {
     font-size: clamp(2.2rem, 4vw, 3.45rem);
     margin: 0
 }
-
 .section h2 em, .contact-section h2 em {
     font-style: normal;
     color: var(--accent)
 }
-
 .section-intro {
     max-width: 22rem;
     color: var(--muted);
@@ -441,46 +373,38 @@ button {
     font-size: .95rem;
     margin: 0
 }
-
 .about-grid {
     display: grid;
     grid-template-columns:1.45fr 1fr;
     gap: 1.2rem
 }
-
 .about-panel, .learning-panel {
     border: 1px solid var(--border);
     border-radius: var(--radius);
     padding: 2.2rem
 }
-
 .about-panel {
     background: #f6f3ff
 }
-
 .panel-icon {
     font-size: 2rem;
     color: var(--accent)
 }
-
 .about-panel h3 {
     font-size: 1.55rem;
     margin: 1rem 0 .6rem
 }
-
 .about-panel p, .learning-panel p {
     color: var(--muted);
     line-height: 1.8;
     max-width: 33rem
 }
-
 .pill-row {
     display: flex;
     gap: .6rem;
     flex-wrap: wrap;
     margin-top: 1.5rem
 }
-
 .pill-row span {
     border: 1px solid #ded7ff;
     background: white;
@@ -490,32 +414,27 @@ button {
     font-size: .78rem;
     font-weight: 800
 }
-
 .learning-caption {
     font-size: .75rem;
     font-weight: 800;
     letter-spacing: .1em
 }
-
 .progress-label {
     display: flex;
     justify-content: space-between;
     font-size: .87rem;
     margin-top: 2.2rem
 }
-
 .progress-label span {
     color: var(--accent);
     font-weight: 800
 }
-
 .progress-track {
     height: .65rem;
     border-radius: 1rem;
     background: #ecebf3;
     margin-top: .75rem
 }
-
 .progress-track span {
     display: block;
     height: 100%;
@@ -523,13 +442,11 @@ button {
     border-radius: 1rem;
     background: var(--accent)
 }
-
 .cards {
     display: grid;
     grid-template-columns:repeat(3, minmax(0, 1fr));
     gap: 1.15rem
 }
-
 .service-card {
     position: relative;
     background: white;
@@ -538,7 +455,6 @@ button {
     padding: 2rem;
     min-height: 17rem
 }
-
 .service-icon {
     display: grid;
     place-items: center;
@@ -549,7 +465,6 @@ button {
     color: var(--accent);
     font-size: 1.6rem
 }
-
 .card-number {
     position: absolute;
     top: 2rem;
@@ -558,18 +473,15 @@ button {
     font-size: .8rem;
     font-weight: 800
 }
-
 .service-card h3 {
     margin: 1.6rem 0 .6rem;
     font-size: 1.25rem
 }
-
 .service-card p {
     line-height: 1.75;
     color: var(--muted);
     font-size: .9rem
 }
-
 .card-arrow {
     position: absolute;
     bottom: 1.3rem;
@@ -577,19 +489,16 @@ button {
     color: var(--accent);
     font-size: 1.3rem
 }
-
 .projects-grid {
     display: grid;
     grid-template-columns:repeat(2, minmax(0, 1fr));
     gap: 1.2rem
 }
-
 .project-card {
     border: 1px solid var(--border);
     border-radius: var(--radius);
     overflow: hidden
 }
-
 .project-art {
     height: 16rem;
     display: grid;
@@ -597,15 +506,12 @@ button {
     position: relative;
     overflow: hidden
 }
-
 .project-lilac .project-art {
     background: #e8dfff
 }
-
 .project-mint .project-art {
     background: #dcf5ed
 }
-
 .art-big {
     position: absolute;
     right: 1.2rem;
@@ -615,7 +521,6 @@ button {
     color: #ffffff70;
     letter-spacing: -.1em
 }
-
 .art-window {
     display: flex;
     flex-direction: column;
@@ -628,7 +533,6 @@ button {
     box-shadow: 0 1rem 3rem #57468b22;
     transform: rotate(-7deg)
 }
-
 .art-window i {
     display: block;
     height: .7rem;
@@ -636,64 +540,52 @@ button {
     border-radius: 1rem;
     background: #c8bbff
 }
-
 .art-window i:nth-child(2) {
     width: 85%;
     background: #e6e1f8
 }
-
 .art-window i:nth-child(3) {
     width: 45%;
     background: #e6e1f8
 }
-
 .art-window b {
     display: block;
     height: 2.5rem;
     border-radius: .5rem;
     background: #f0edfb
 }
-
 .art-window b:last-child {
     width: 65%
 }
-
 .project-mint .art-window {
     transform: rotate(7deg)
 }
-
 .project-mint .art-window i {
     background: #9fe5d1
 }
-
 .project-meta {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 1.5rem
 }
-
 .project-meta h3 {
     margin: 0 0 .35rem
 }
-
 .project-meta p {
     margin: 0;
     color: var(--muted);
     font-size: .85rem
 }
-
 .project-meta > span {
     color: var(--accent);
     font-size: 1.6rem
 }
-
 .stats-grid {
     display: grid;
     grid-template-columns:repeat(3, 1fr);
     gap: 1rem
 }
-
 .stat-card {
     background: white;
     border: 1px solid var(--border);
@@ -701,75 +593,62 @@ button {
     padding: 2.5rem;
     text-align: center
 }
-
 .stat-card strong {
     display: block;
     color: var(--accent);
     font-size: 3.4rem;
     font-family: Manrope, sans-serif
 }
-
 .stat-card span {
     color: var(--muted)
 }
-
 .faq-list {
     display: grid;
     gap: 1rem
 }
-
 .faq-item {
     border: 1px solid var(--border);
     border-radius: 1rem;
     padding: 1.4rem 1.7rem
 }
-
 .faq-item h3 {
     margin: .2rem 0 .7rem
 }
-
 .faq-item p {
     margin: 0;
     color: var(--muted);
     line-height: 1.7
 }
-
 .contact-section {
     padding-block: 6rem;
     background: #25243b;
     color: white
 }
-
 .contact-grid {
     display: grid;
     grid-template-columns:1fr 1fr;
     gap: 5rem
 }
-
 .contact-section p:not(.section-label) {
     color: #b9b7ce;
     line-height: 1.85
 }
-
 .contact-email {
     display: inline-block;
     color: #c7b7ff;
     font-weight: 800;
     margin-top: 1.5rem
 }
-
 .contact-form {
     display: flex;
     flex-direction: column;
     gap: .6rem
 }
-
 .contact-form label {
     font-size: .85rem;
     font-weight: 700;
     margin-top: .5rem
 }
-
 .contact-form input, .contact-form textarea {
     border: 1px solid #57546e;
     border-radius: .7rem;
@@ -778,25 +657,20 @@ button {
     color: white;
     outline: none
 }
-
 .contact-form input::placeholder, .contact-form textarea::placeholder {
     color: #9996b0
 }
-
 .contact-form .button {
     margin-top: .7rem
 }
-
 .contact-form .form-note {
     font-size: .75rem;
     margin: 0
 }
-
 .footer {
     background: #1f1e32;
     color: white
 }
-
 .footer-inner {
     min-height: 6rem;
     display: flex;
@@ -804,53 +678,42 @@ button {
     justify-content: space-between;
     gap: 1rem
 }
-
 .footer-inner > span {
     color: #b6b4ca;
     font-size: .85rem
 }
-
 .footer-inner > a:last-child {
     font-size: .85rem
 }
-
 @media (max-width: 60rem) {
     .header-inner {
         gap: 1rem
     }
-
     .nav {
         gap: 1rem
     }
-
     .header-cta {
         display: none
     }
-
     .hero {
         gap: 1rem
     }
-
     .chip-top {
         right: -.5rem
     }
-
     .chip-bottom {
         left: -.5rem
     }
 }
-
 @media (max-width: 48rem) {
     .container {
         width: min(100% - 2rem, 72rem)
     }
-
     .header-inner {
         min-height: 4.6rem;
         flex-wrap: wrap;
         gap: 0
     }
-
     .burger {
         display: flex;
         flex-direction: column;
@@ -861,14 +724,12 @@ button {
         height: 2.6rem;
         cursor: pointer
     }
-
     .burger span {
         width: 1.5rem;
         height: .14rem;
         border-radius: 1rem;
         background: var(--ink)
     }
-
     .nav {
         display: none;
         flex-basis: 100%;
@@ -877,132 +738,102 @@ button {
         margin: 0;
         padding: .5rem 0 1rem
     }
-
     .nav a {
         padding: .75rem .3rem
     }
-
     .nav-toggle:checked ~ .nav {
         display: flex
     }
-
     .hero {
         grid-template-columns:1fr;
         padding-block: 3.5rem
     }
-
     .hero-visual {
         min-height: 23rem
     }
-
     .code-card {
         max-width: 20rem
     }
-
     .floating-chip {
         font-size: .65rem
     }
-
     .ticker-inner {
         justify-content: center;
         gap: 1.2rem;
         padding-block: 1rem
     }
-
     .section {
         padding-block: 4rem
     }
-
     .section-heading {
         display: block
     }
-
     .section-intro {
         margin-top: 1.2rem
     }
-
     .about-grid, .contact-grid {
         grid-template-columns:1fr;
         gap: 1rem
     }
-
     .cards {
         grid-template-columns:1fr 1fr
     }
-
     .contact-grid {
         gap: 2rem
     }
-
     .projects-grid {
         grid-template-columns:1fr
     }
-
     .footer-inner {
         flex-wrap: wrap;
         padding-block: 1.5rem
     }
 }
-
 @media (max-width: 34rem) {
     .hero h1 {
         font-size: 2.8rem
     }
-
     .hero-visual {
         min-height: 20rem
     }
-
     .orbit-two {
         width: 21rem;
         height: 21rem
     }
-
     .orbit-one {
         width: 16rem;
         height: 16rem
     }
-
     .code-card {
         width: 90%
     }
-
     .chip-top {
         top: 1rem
     }
-
     .chip-bottom {
         bottom: 1rem
     }
-
     .cards, .stats-grid {
         grid-template-columns:1fr
     }
-
     .section h2, .contact-section h2 {
         font-size: 2.3rem
     }
-
     .about-panel, .learning-panel {
         padding: 1.5rem
     }
-
     .ticker-star {
         display: none
     }
-
     .ticker-inner {
         gap: .8rem;
         font-size: .7rem
     }
-
     .footer-inner > span {
         order: 3;
         width: 100%
     }
 }
-
-/* Подготовка интерфейса к лекциям №9–15. Здесь только стили, без готовой JS-логики. */
 .theme-toggle {
     border: 1px solid var(--border);
     background: var(--soft);
@@ -1011,16 +842,13 @@ button {
     font-size: 1.1rem;
     color: var(--accent)
 }
-
 .theme-toggle:disabled, .filter-button:disabled, .faq-question:disabled, .review-controls button:disabled {
     cursor: default
 }
-
 .about-next {
     margin-top: 1.3rem !important;
     font-size: .85rem
 }
-
 .about-link-placeholder {
     display: inline-flex;
     align-items: center;
@@ -1028,13 +856,11 @@ button {
     color: var(--accent);
     font-weight: 800
 }
-
 .about-link-placeholder small {
     font-size: .68rem;
     color: var(--muted);
     font-weight: 500
 }
-
 .portfolio-controls {
     display: flex;
     align-items: end;
@@ -1043,13 +869,11 @@ button {
     flex-wrap: wrap;
     margin-bottom: 1.5rem
 }
-
 .portfolio-filters {
     display: flex;
     flex-wrap: wrap;
     gap: .55rem
 }
-
 .filter-button {
     border: 1px solid var(--border);
     background: #fff;
@@ -1058,13 +882,11 @@ button {
     padding: .7rem 1rem;
     font-weight: 700
 }
-
 .filter-button.active {
     background: var(--accent);
     color: white;
     border-color: var(--accent)
 }
-
 .search-field {
     display: flex;
     flex-direction: column;
@@ -1073,7 +895,6 @@ button {
     font-size: .75rem;
     font-weight: 700
 }
-
 .search-field input {
     width: min(100%, 19rem);
     min-width: 15rem;
@@ -1082,13 +903,11 @@ button {
     padding: .85rem 1rem;
     background: #fafaff
 }
-
 .projects-count {
     color: var(--muted);
     font-size: .85rem;
     margin-top: 1.25rem
 }
-
 .faq-question {
     display: flex;
     align-items: center;
@@ -1103,24 +922,19 @@ button {
     font-size: 1.06rem;
     font-weight: 800
 }
-
 .faq-question span {
     color: var(--accent);
     font-size: 1.4rem
 }
-
 .faq-item h3 {
     margin: 0 0 .7rem
 }
-
 .faq-answer p {
     margin: 0
 }
-
 .faq-answer {
     color: var(--muted)
 }
-
 .review-card {
     background: white;
     border: 1px solid var(--border);
@@ -1128,25 +942,21 @@ button {
     padding: 2rem;
     max-width: 48rem
 }
-
 .review-stars {
     color: #e8a23b;
     letter-spacing: .22rem
 }
-
 .review-card blockquote {
     margin: 1rem 0 1.5rem;
     font-size: clamp(1.2rem, 2vw, 1.65rem);
     line-height: 1.6;
     font-weight: 700
 }
-
 .review-person {
     display: flex;
     align-items: center;
     gap: .85rem
 }
-
 .review-avatar {
     display: grid;
     place-items: center;
@@ -1157,17 +967,14 @@ button {
     color: var(--accent);
     font-weight: 800
 }
-
 .review-person div {
     display: grid;
     gap: .2rem
 }
-
 .review-person div span {
     font-size: .8rem;
     color: var(--muted)
 }
-
 .review-controls {
     max-width: 48rem;
     display: flex;
@@ -1177,12 +984,10 @@ button {
     color: var(--muted);
     font-size: .85rem
 }
-
 .review-controls > div {
     display: flex;
     gap: .5rem
 }
-
 .review-controls button {
     width: 2.8rem;
     height: 2.8rem;
@@ -1192,7 +997,6 @@ button {
     font-size: 1.2rem;
     color: var(--accent)
 }
-
 .greeting-card {
     display: grid;
     grid-template-columns:1fr 1fr;
@@ -1203,31 +1007,25 @@ button {
     background: #f7f3ff;
     border-radius: var(--radius)
 }
-
 .greeting-card h2 {
     font-size: clamp(1.9rem, 3vw, 2.6rem)
 }
-
 .greeting-card p:not(.section-label) {
     color: var(--muted)
 }
-
 .greeting-input {
     display: grid;
     gap: .65rem
 }
-
 .greeting-input label {
     font-size: .85rem;
     font-weight: 800
 }
-
 .greeting-input > div {
     display: flex;
     gap: .5rem;
     flex-wrap: wrap
 }
-
 .greeting-input input {
     flex: 1;
     min-width: 10rem;
@@ -1236,109 +1034,79 @@ button {
     border-radius: .75rem;
     background: white
 }
-
 .greeting-input small {
     color: var(--muted)
 }
-
 .field-error {
     display: block;
     min-height: .15rem;
     color: #ffaaaa;
     font-size: .78rem
 }
-
 .contact-form input:focus-visible, .contact-form textarea:focus-visible, .greeting-input input:focus-visible, .search-field input:focus-visible {
     outline: 2px solid #b6a3ff;
     outline-offset: 2px
 }
-
-/* Будущие задания: .dark-theme (№9), .faq-item.active (№11), .reveal.visible (№15). Студенты создают их сами. */
 @media (max-width: 48rem) {
     .portfolio-controls {
         align-items: stretch
     }
-
     .search-field input {
         width: 100%
     }
-
     .greeting-card {
         grid-template-columns:1fr
     }
-
     .theme-toggle {
         margin-left: .7rem
     }
-
     .review-card {
         padding: 1.5rem
     }
 }
-
 @media (max-width: 34rem) {
     .greeting-card {
         padding: 1.4rem
     }
-
     .portfolio-filters {
         gap: .35rem
     }
-
     .filter-button {
         font-size: .78rem;
         padding: .6rem .75rem
     }
-
     .review-card blockquote {
         font-size: 1.1rem
     }
 }
-
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto
     }
 }
-
-/* ==========================================================================
-   ЛАБОРАТОРНАЯ №11 — интерактивность
-   ========================================================================== */
-
-/* --- Плавная смена темы --- */
 body, .header, .service-card, .stat-card, .faq-item, .review-card,
 .about-panel, .greeting-card, .floating-chip, .ticker {
     transition: background-color .3s ease, color .3s ease, border-color .3s ease
 }
-
-/* --- Кнопка темы теперь активна --- */
 .theme-toggle {
     cursor: pointer
 }
-
-/* --- FAQ: ответ скрыт, пока у .faq-item нет класса active --- */
 .faq-answer {
     display: none
 }
-
 .faq-item.active .faq-answer {
     display: block
 }
-
 .faq-item:not(.active) h3 {
     margin-bottom: 0
 }
-
 .faq-question:focus-visible, .theme-toggle:focus-visible, .review-controls button:focus-visible {
     outline: 2px solid #b6a3ff;
     outline-offset: 2px
 }
-
 .review-controls button {
     cursor: pointer
 }
-
-/* --- Тёмная тема: класс .dark у <body> --- */
 body.dark {
     --ink: #ececf8;
     --muted: #a6a8bd;
@@ -1350,7 +1118,6 @@ body.dark {
     --white: #1e1d33;
     background: #12111f
 }
-
 body.dark .header,
 body.dark .service-card,
 body.dark .stat-card,
@@ -1363,104 +1130,79 @@ body.dark .review-controls button,
 body.dark .button-outline {
     background: #1e1d33
 }
-
 body.dark .ticker,
 body.dark .search-field input,
 body.dark .greeting-input input {
     background: #181728
 }
-
 body.dark .about-panel,
 body.dark .greeting-card,
 body.dark .eyebrow {
     background: #221f3a;
     border-color: #36344f
 }
-
 body.dark .section-soft {
     background: #1a1930
 }
-
 body.dark .progress-track {
     background: #36344f
 }
-
 body.dark .nav a,
 body.dark .eyebrow,
 body.dark .pill-row span,
 body.dark .button-outline {
     color: #cfcbe8
 }
-
 body.dark .button-outline,
 body.dark .greeting-input input,
 body.dark .pill-row span {
     border-color: #4a4766
 }
-
 body.dark .greeting-input input {
     color: var(--ink)
 }
-
 body.dark .header-cta,
 body.dark .button-primary,
 body.dark .filter-button.active {
     background: #7455e8;
     color: #fff
 }
-
 body.dark .button-primary:hover {
     background: #5b3ad7
 }
-
 body.dark .service-icon,
 body.dark .review-avatar {
     background: #2d2950
 }
-
 body.dark .project-lilac .project-art {
     background: #2b2650
 }
-
 body.dark .project-mint .project-art {
     background: #1d3a35
 }
-
 body.dark .hero-visual {
     background: radial-gradient(circle at 50% 50%, #2a2450 0%, #1a1930 57%, transparent 73%)
 }
-
 body.dark .visual-orbit {
     border-color: #3d3768
 }
-
 body.dark .contact-section {
     background: #0c0b16
 }
-
 @media (prefers-reduced-motion: reduce) {
     body, .header, .service-card, .stat-card, .faq-item, .review-card,
     .about-panel, .greeting-card, .floating-chip, .ticker {
         transition: none
     }
 }
-
-/* ==========================================================================
-   ЛАБОРАТОРНАЯ №12 — динамическое портфолио
-   ========================================================================== */
-
-/* --- Скрытие элементов --- */
 .hidden {
     display: none !important
 }
-
-/* --- Выпадающие списки --- */
 .portfolio-selects {
     display: flex;
     flex-wrap: wrap;
     gap: 1rem
 }
-
 .select-field {
     display: flex;
     flex-direction: column;
@@ -1470,7 +1212,6 @@ body.dark .contact-section {
     font-size: .75rem;
     font-weight: 700
 }
-
 .select-field select {
     width: 100%;
     min-width: 0;
@@ -1480,19 +1221,15 @@ body.dark .contact-section {
     background: #fafaff;
     color: var(--ink)
 }
-
 .select-field select:focus-visible {
     outline: 2px solid #b6a3ff;
     outline-offset: 2px
 }
-
-/* --- Карточка проекта --- */
 .project-card {
     display: flex;
     flex-direction: column;
     background: var(--white)
 }
-
 .project-image {
     display: block;
     width: 100%;
@@ -1501,7 +1238,6 @@ body.dark .contact-section {
     background: linear-gradient(135deg, #e8dfff, #dcf5ed);
     color: var(--muted)
 }
-
 .project-body {
     display: flex;
     flex-direction: column;
@@ -1509,24 +1245,20 @@ body.dark .contact-section {
     flex: 1;
     padding: 1.5rem
 }
-
 .project-body h3 {
     margin: 0
 }
-
 .project-description {
     margin: 0;
     color: var(--muted);
     font-size: .9rem;
     line-height: 1.6
 }
-
 .project-tags {
     display: flex;
     flex-wrap: wrap;
     gap: .4rem
 }
-
 .tag {
     padding: .3rem .75rem;
     border-radius: 10rem;
@@ -1535,7 +1267,6 @@ body.dark .contact-section {
     font-size: .75rem;
     font-weight: 700
 }
-
 .project-info {
     display: flex;
     align-items: center;
@@ -1545,13 +1276,10 @@ body.dark .contact-section {
     font-size: .85rem;
     font-weight: 700
 }
-
 .project-rating {
     color: #f5a524;
     letter-spacing: .1em
 }
-
-/* --- Счётчик и «Показать ещё» --- */
 .projects-footer {
     display: flex;
     align-items: center;
@@ -1560,12 +1288,9 @@ body.dark .contact-section {
     gap: 1rem;
     margin-top: 1.25rem
 }
-
 .projects-footer .projects-count {
     margin: 0
 }
-
-/* --- Empty State --- */
 .empty-state {
     padding: 3rem 1.5rem;
     text-align: center;
@@ -1573,56 +1298,39 @@ body.dark .contact-section {
     border-radius: var(--radius);
     color: var(--muted)
 }
-
 .empty-state h3 {
     margin: 0 0 .5rem;
     color: var(--ink)
 }
-
 .empty-state p {
     margin: 0
 }
-
-/* --- Тёмная тема для нового раздела --- */
 body.dark .select-field select {
     background: #181728;
     border-color: #4a4766
 }
-
 body.dark .tag {
     background: #2d2950;
     color: #cfcbe8
 }
-
 body.dark .project-image {
     background: linear-gradient(135deg, #2b2650, #1d3a35)
 }
-
-/* ==========================================================================
-   ЛАБОРАТОРНАЯ №13 — поиск, форма, валидация
-   ========================================================================== */
-
-/* --- Поиск --- */
 .portfolio-search {
     flex: 1 1 100%
 }
-
 .search-row {
     display: flex;
     gap: .55rem
 }
-
 .portfolio-search .search-row input {
     flex: 1;
     width: auto;
     min-width: 0
 }
-
-/* --- Кнопка «Заказать» в карточках услуг --- */
 .service-card {
     padding-bottom: 4.5rem
 }
-
 .service-order {
     margin-top: .4rem;
     border: 1px solid var(--accent);
@@ -1634,13 +1342,10 @@ body.dark .project-image {
     cursor: pointer;
     transition: background .2s, color .2s
 }
-
 .service-order:hover, .service-order:focus-visible {
     background: var(--accent);
     color: #fff
 }
-
-/* --- Форма --- */
 .contact-form select {
     border: 1px solid #57546e;
     border-radius: .7rem;
@@ -1649,54 +1354,44 @@ body.dark .project-image {
     color: white;
     outline: none
 }
-
 .contact-form select:focus-visible {
     outline: 2px solid #b6a3ff;
     outline-offset: 2px
 }
-
 .contact-form textarea {
     resize: vertical;
     max-width: 100%
 }
-
 .contact-form .invalid {
     border-color: #ff7b7b;
     box-shadow: 0 0 0 2px rgba(255, 123, 123, .25)
 }
-
 .contact-form .valid {
     border-color: #6fe0a0
 }
-
 .contact-form .field-error {
     min-height: 1.1rem;
     font-weight: 600
 }
-
 .contact-form .field-error:not(:empty)::before {
     content: "⚠ "
 }
-
 .message-meta {
     display: flex;
     justify-content: space-between;
     gap: 1rem
 }
-
 .char-counter {
     color: #b9b7ce;
     font-size: .78rem;
     white-space: nowrap
 }
-
 .checkbox-row {
     display: flex;
     align-items: flex-start;
     gap: .7rem;
     margin-top: .5rem
 }
-
 .contact-form .checkbox-row input {
     flex: none;
     width: 1.2rem;
@@ -1705,36 +1400,28 @@ body.dark .project-image {
     margin-top: .15rem;
     accent-color: var(--accent)
 }
-
 .contact-form .checkbox-row label {
     margin-top: 0;
     font-weight: 500;
     line-height: 1.5
 }
-
 .contact-form .checkbox-row input.invalid {
     outline: 2px solid #ff7b7b
 }
-
 #form-feedback {
     min-height: 1.5rem;
     margin: 0
 }
-
 #form-feedback.success {
     color: #8be9b4;
     font-weight: 700
 }
-
 @media (max-width: 34rem) {
     .search-row {
         flex-direction: column
     }
 }
-
-/* ===== Лабораторная 14 ===== */
 [hidden] { display: none !important; }
-
 .project-card { position: relative; }
 .favorite-button {
     position: absolute; top: .75rem; right: .75rem;
@@ -1744,8 +1431,6 @@ body.dark .project-image {
 }
 .favorite-button[aria-pressed="true"] { color: #e11d48; }
 .favorites-bar { display: flex; }
-
-/* секция контактов тёмная, поэтому статусу нужен светлый фон */
 #form-status {
     display: flex; align-items: center; gap: .6rem;
     padding: .8rem 1rem; border-radius: .7rem; background: #fff; font-weight: 700;
@@ -1759,3 +1444,13 @@ body.dark .project-image {
 #form-status.loading { color: #6d28d9; }
 #form-status.success { color: #15803d; }
 #form-status.error { color: #b91c1c; }
+[hidden] { display: none !important; }
+section[id] { scroll-margin-top: 6rem; }
+.load-status { color: var(--muted); }
+.blog-controls { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; }
+.blog-controls input, .blog-controls select { font: inherit; padding: .75rem 1rem; max-width: 100%; color: var(--ink); background: var(--white); border: 1px solid var(--border); border-radius: .75rem; }
+#blog-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin-bottom: 1.5rem; align-items: start; }
+.blog-card { padding: 1.25rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--white); overflow-wrap: anywhere; }
+.blog-card small { display: block; margin-bottom: 1rem; color: var(--muted); }
+@media (max-width: 60rem) { #blog-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 34rem) { #blog-list { grid-template-columns: 1fr; } }
